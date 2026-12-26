@@ -10,3 +10,9 @@ Hoje eu vou organizar minhas ideias e praticar Markdown.
 ## Revisão
 
 No fim do dia, eu vou revisar o que aprendi.
+
+Aprendi um comando para converter um vídeo em GIF:
+
+```bash
+ffmpeg -i input.mp4 -vf scale=320:-1 -r 10 output.gif
+```
