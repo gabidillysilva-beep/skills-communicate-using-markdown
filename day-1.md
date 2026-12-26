@@ -2,6 +2,8 @@
 
 ## Planejamento da manhã
 
+<img alt="Manhã nublada" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
+
 Hoje eu vou organizar minhas ideias e praticar Markdown.
 
 - [ ] Ver o [blog do GitHub](https://github.blog/) para ideias de temas.
